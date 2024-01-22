@@ -19,5 +19,5 @@ Given that I am in the role of a logged in user, I can go to "My Profile" tab an
 
 #### 8. As an user, I want to see a course's information when I try to add it to my calendar so that I don't have to check the roadmap every time.
 
-#### 9. As an admin, I can add/delete/edit a course at a specific university for a specific term.
+#### 9. As an admin, I can create/delete/edit a course at a specific university for a specific term.
 Might just reduce this to UoM only.
