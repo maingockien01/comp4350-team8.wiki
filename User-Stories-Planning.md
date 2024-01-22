@@ -17,7 +17,7 @@ Given that I am in the role of a logged in user, I can go to "My Profile" tab an
 
 #### 7. As an user, I want to view a roadmap of my degree so that I know which classes I should take.
 
-#### 8. As an user, I want to see which the prerequisite of a course when I try to add it to my calendar so that I don't have to check the roadmap every time.
+#### 8. As an user, I want to see a course's information when I try to add it to my calendar so that I don't have to check the roadmap every time.
 
 #### 9. As an admin, I can add/delete/edit courses at a specific university for a specific term.
 Might just reduce this to UoM only.
