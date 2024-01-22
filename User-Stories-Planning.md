@@ -11,9 +11,9 @@ Given that I am in the role of a logged in user, I can go to "My Profile" tab an
 ## Courses/Calendar Management
 #### 4. As an user, I want to see which courses are available during this/other terms so I can know which course can I add.
 
-#### 5. As an user, I want to add/drop courses so that I can view them in my calendar.
+#### 5. As an user, I want to view my calendar so that I know which class is when.
 
-#### 6. As an user, I want to view my calendar so that I know which class is when.
+#### 6. As an user, I want to add/drop courses so that I can view them in my calendar.
 
 #### 7. As an user, I want to view a roadmap of my degree so that I know which classes I should take.
 
