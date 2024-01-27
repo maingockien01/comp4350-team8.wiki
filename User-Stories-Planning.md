@@ -1,23 +1,30 @@
 ## Account Management
-#### 1. As a new user, I want to create an account so that I can manage my courses.
+#### As a new user, I want to create an account so that I can manage my courses.
 Given that I am in the role of an unregistered user, when I open the webpage, the system shows me a Login or Register page. When I click on "Register", the system will show me a page where I can fill in the required details (email, username, password), and when I click the “Register” button or press enter on the keyboard, the system stores my information and logs me in.
 
-#### 2. As an existing user, I want to sign into my account so that I can manage my courses.
+#### As an existing user, I want to sign into my account so that I can manage my courses.
 Given that I am in the role of a registered user, when I open the webpage, I can fill in the required details (email, username, password), and when I click the “Login” button or press enter on the keyboard, the system logs me in and redirect to my main page.
 
-#### 3. As a logged-in user, I want to change my account information so that I can have a profile that is up to date.
+#### As a logged-in user, I want to change my account information so that I can have a profile that is up to date.
 Given that I am in the role of a logged in user, I can go to "My Profile" tab and edit my information (name, age, profile picture, university, ...). Then after I click save, the system stores my new information and show the updated profile.
 
-## Courses/Calendar Management
-#### 4. As an user, I want to see which courses are available during this/other terms so I can know which course can I add.
+## Courses Management
+#### As an user, I want to see which courses are available during a specific term so I can know which course can I add.
+- As an user, when viewing list of courses, I want to see important information of the course (time slot/sections/preq)
+- As an user, I want to filter courses. 
 
-#### 5. As an user, I want to view my calendar so that I know class time.
+#### As an user, I want to add/drop courses so that I can view them in my calendar.
 
-#### 6. As an user, I want to add/drop courses so that I can view them in my calendar.
+#### As an user, I want to see a course full information when I clicked on a specific course.
 
-#### 7. As an user, I want to view a roadmap of my degree so that I know which classes I should take.
+## Calendar
+#### As an user, I want to view my calendar so that I know my class time.
 
-#### 8. As an user, I want to see a course's information when I try to add it to my calendar so that I don't have to check the roadmap every time.
+#### As an user, I want to add class time to my Google Calendar.
 
-#### 9. As an admin, I can create/delete/edit a course at a specific university for a specific term.
-Might just reduce this to UoM only.
+#### As an user, I want to see when are my exams in my calendar.
+
+## Roadmap
+#### As an user, I want to view a roadmap of my degree so that I know which classes I should take.
+
+#### As an user, I want to create my own customized roadmap.
