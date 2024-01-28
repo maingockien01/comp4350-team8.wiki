@@ -28,17 +28,27 @@ Given that I am in the role of a logged in user, I can go to "My Profile" tab an
 #### As an user, I want to view a roadmap of my degree so that I know which classes I should take.
 
 Given I'm on Roadmap page,
+
 When I click "View degree roadmap",
+
 and select a degree,
+
 Then web will show me a recommended course roadmap for the degree.
 
 #### As an user, I want to create my own customized roadmap.
 
 Given I'm a logged-in user,
+
 and on Roadmap page,
+
 When I click see my roadmap,
+
 Then web will show me my course roadmap,
+
 and I could add and remove courses in roadmap.
+
 When I click "View degree roadmap",
+
 and select a degree,
+
 Then web will show option to copy/overwrite my customized roadmap as a template. 
