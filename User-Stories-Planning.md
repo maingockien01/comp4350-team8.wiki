@@ -20,7 +20,7 @@ Given that I am in the role of a logged in user, I can go to "My Profile" tab an
 ## Calendar
 #### As an user, I want to view my calendar so that I know my class time.
 
-#### As an user, I want to add class time to my Google Calendar.
+#### As an user, I want to export my timetable to my Google Calendar.
 
 #### As an user, I want to see when are my exams in my calendar.
 
