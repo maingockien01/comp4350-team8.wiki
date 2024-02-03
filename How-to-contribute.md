@@ -6,7 +6,7 @@
 
 ## Windows (VS code)
 
-- Install extension `Develop Container`. 
+- Install extension `Dev Container`. 
 - In VSCode Command Palete (`Ctr` + `Shift` + `P`), type and select `Dev Container: Reopen in Container`.
 - The container will take few minutes to run up. After the develop container is up the VSCode is ready, open the terminal.
 - Run commands:
