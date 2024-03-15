@@ -8,6 +8,13 @@
 ### Issue 19: As a logged-in user, I want to change my account information so that I can have a profile that is up to date.
 ![image](https://github.com/maingockien01/comp4350-team8/assets/65924344/ab48c4c6-1ec9-4072-9616-4167da9fb767)
 
+### Issue 12: As an user, I want to view my calendar so that I know my class time.
+![Database model - Page 1](https://github.com/maingockien01/comp4350-team8/assets/55950385/9e63d458-f4f2-49eb-bd72-baebdb2fc985)
+
+### Issue 13: As an user, I want to export my timetable.
+![Blank diagram(1)](https://github.com/maingockien01/comp4350-team8/assets/55950385/3a67f17c-0b43-49ba-98ba-5807ab53e0e2)
+
+### Issue 
 ![check2](https://github.com/maingockien01/comp4350-team8/assets/84072576/a037254d-bf5b-4884-b62a-82f578907f74)
 
 # Roadmap
