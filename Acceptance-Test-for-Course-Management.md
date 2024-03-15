@@ -1,1 +1,1 @@
-[Acceptance test.docx](https://github.com/maingockien01/comp4350-team8/files/14611228/Acceptance.test.docx)
+[Acceptance test.pdf](https://github.com/maingockien01/comp4350-team8/files/14611241/Acceptance.test.pdf)
