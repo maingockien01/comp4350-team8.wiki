@@ -1,7 +1,7 @@
 ### Acceptance Tests for Course Management feature
 [Acceptance test.pdf](https://github.com/maingockien01/comp4350-team8/files/14611241/Acceptance.test.pdf)
 
-### Acceptance Tests for Course Management feature
+### Acceptance Tests for Account Management feature
 **1. Signup Page Navigation**
 Test Steps:
 - Step 1: Open the website.
